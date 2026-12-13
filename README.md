@@ -88,6 +88,6 @@ Superpower:     Turning 15s database timeouts into sub-second Top-K retrieval & 
 </div>
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=HarshdeepSingh-Dev&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0f172a&title_color=fde047&icon_color=4ade80&text_color=e2e8f0" alt="GitHub Stats" height="165" />
+  <img src="./assets/stats.svg" alt="Engineering Stats" height="165" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=HarshdeepSingh-Dev&layout=compact&theme=tokyonight&hide_border=true&bg_color=0f172a&title_color=fde047&text_color=e2e8f0" alt="Top Languages" height="165" />
 </div>
