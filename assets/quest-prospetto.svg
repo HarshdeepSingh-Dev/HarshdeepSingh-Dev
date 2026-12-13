@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 132" width="100%" height="132" role="img" aria-label="Quest 1: Prospetto">
+  <style>
+    .px { shape-rendering: crispEdges; }
+    .adv { font-family: 'Courier New', Courier, monospace; font-weight: 900; fill: #fbbf24; font-size: 12px; letter-spacing: 1px; }
+    .tag { font-family: 'Courier New', Courier, monospace; font-weight: 900; fill: #38bdf8; font-size: 11px; }
+    .title { font-family: 'Courier New', Courier, monospace; font-weight: 900; fill: #f8fafc; font-size: 16px; }
+    .desc { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; fill: #cbd5e1; font-size: 12.5px; }
+    .pill { font-family: 'Courier New', Courier, monospace; font-weight: 700; fill: #a7f3d0; font-size: 11px; }
+  </style>
+  <rect x="2" y="2" width="856" height="128" rx="6" fill="#18181b" stroke="#52525b" stroke-width="3" class="px"/>
+  <rect x="7" y="7" width="846" height="118" rx="3" fill="none" stroke="#27272a" stroke-width="2" class="px"/>
+
+  <!-- Item Slot + Diamond Pickaxe -->
+  <rect x="18" y="22" width="84" height="84" fill="#27272a" stroke="#71717a" stroke-width="3" class="px"/>
+  <g class="px" transform="translate(32, 34)">
+    <!-- Handle -->
+    <rect x="8" y="44" width="8" height="8" fill="#92400e"/>
+    <rect x="16" y="36" width="8" height="8" fill="#78350f"/>
+    <rect x="24" y="28" width="8" height="8" fill="#92400e"/>
+    <rect x="32" y="20" width="8" height="8" fill="#78350f"/>
+    <!-- Diamond Head -->
+    <rect x="14" y="4" width="28" height="8" fill="#22d3ee"/>
+    <rect x="34" y="8" width="12" height="12" fill="#06b6d4"/>
+    <rect x="42" y="16" width="8" height="24" fill="#22d3ee"/>
+    <rect x="22" y="6" width="10" height="4" fill="#cffafe"/>
+  </g>
+
+  <text x="120" y="30" class="adv">ADVANCEMENT MADE!  •  QUEST #01</text>
+  <text x="838" y="30" text-anchor="end" class="tag">[LEAD - CLIENT &amp; SERVER]</text>
+  <text x="120" y="53" class="title">Prospetto — 400M+ B2B Search &amp; Chrome MV3 Extension</text>
+  <text x="120" y="74" class="desc">Led client &amp; server architecture beating market competitors on data accuracy and speed. Eliminated 15s search</text>
+  <text x="120" y="91" class="desc">timeouts via ParadeDB BM25 Top-K ranking (0.79 → 0.98 completeness) &amp; built a rare MV3 extension for X (Twitter),</text>
+  <text x="120" y="112" class="pill">LinkedIn, GitHub &amp; Company Sites  •  294M Backfill (2h 20m)  •  Next.js • Hono • PostgreSQL • MCP • Docker</text>
+</svg>

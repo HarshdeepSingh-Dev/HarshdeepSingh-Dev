@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 132" width="100%" height="132" role="img" aria-label="Quest 4: Schoopla &amp; Devoptiv">
+  <style>
+    .px { shape-rendering: crispEdges; }
+    .adv { font-family: 'Courier New', Courier, monospace; font-weight: 900; fill: #fbbf24; font-size: 12px; letter-spacing: 1px; }
+    .tag { font-family: 'Courier New', Courier, monospace; font-weight: 900; fill: #4ade80; font-size: 11px; }
+    .title { font-family: 'Courier New', Courier, monospace; font-weight: 900; fill: #f8fafc; font-size: 16px; }
+    .desc { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; fill: #cbd5e1; font-size: 12.5px; }
+    .pill { font-family: 'Courier New', Courier, monospace; font-weight: 700; fill: #a7f3d0; font-size: 11px; }
+  </style>
+  <rect x="2" y="2" width="856" height="128" rx="6" fill="#18181b" stroke="#52525b" stroke-width="3" class="px"/>
+  <rect x="7" y="7" width="846" height="118" rx="3" fill="none" stroke="#27272a" stroke-width="2" class="px"/>
+
+  <!-- Item Slot + Crafting / Emerald Block -->
+  <rect x="18" y="22" width="84" height="84" fill="#27272a" stroke="#71717a" stroke-width="3" class="px"/>
+  <g class="px" transform="translate(34, 38)">
+    <rect x="4" y="4" width="44" height="44" fill="#16a34a"/>
+    <rect x="10" y="10" width="32" height="32" fill="#22c55e"/>
+    <rect x="16" y="16" width="20" height="20" fill="#4ade80"/>
+    <rect x="18" y="18" width="8" height="8" fill="#bbf7d0"/>
+  </g>
+
+  <text x="120" y="30" class="adv">ADVANCEMENT MADE!  •  QUEST #04</text>
+  <text x="838" y="30" text-anchor="end" class="tag">[CANVAS &amp; FULL-STACK WEB]</text>
+  <text x="120" y="53" class="title">Schoopla K-12 Canvas &amp; Devoptiv Next.js 15 Platforms</text>
+  <text x="120" y="74" class="desc">Built a multi-slide Konva.js interactive lesson editor with IndexedDB offline persistence, Socket.IO real-time</text>
+  <text x="120" y="91" class="desc">role workflows, and pen-test RBAC hardening; migrated 100+ marketing pages &amp; built Dubai real-estate apps.</text>
+  <text x="120" y="112" class="pill">Next.js 15 • React 19 • Konva.js • Socket.IO • Express • MongoDB • Google Maps • NextAuth</text>
+</svg>

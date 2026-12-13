@@ -1,0 +1,159 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 230" width="100%" height="230" role="img" aria-label="Harshdeep Singh - Minecraft Style Full Stack Engineer Banner">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0b1026"/>
+      <stop offset="58%" stop-color="#172554"/>
+      <stop offset="100%" stop-color="#1e3a8a"/>
+    </linearGradient>
+    <linearGradient id="xpGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#4ade80"/>
+      <stop offset="50%" stop-color="#a3e635"/>
+      <stop offset="100%" stop-color="#22c55e"/>
+    </linearGradient>
+    <style>
+      .px { shape-rendering: crispEdges; }
+      .title { font-family: 'Courier New', Courier, monospace; font-weight: 900; fill: #f8fafc; letter-spacing: 3px; }
+      .title-shadow { font-family: 'Courier New', Courier, monospace; font-weight: 900; fill: #0f172a; letter-spacing: 3px; }
+      .sub { font-family: 'Courier New', Courier, monospace; font-weight: 700; fill: #fde047; letter-spacing: 1.2px; }
+      .xp-txt { font-family: 'Courier New', Courier, monospace; font-weight: 700; fill: #bbf7d0; font-size: 11px; }
+      .hud-lbl { font-family: 'Courier New', Courier, monospace; font-weight: 700; fill: #cbd5e1; font-size: 11px; }
+      @keyframes floatY { 0%,100% { transform: translateY(0px); } 50% { transform: translateY(-5px); } }
+      @keyframes drift { 0% { transform: translateX(-20px); } 50% { transform: translateX(20px); } 100% { transform: translateX(-20px); } }
+      @keyframes twinkle { 0%,100% { opacity: 0.35; } 50% { opacity: 1; } }
+      @keyframes pulse { 0%,100% { opacity: 0.75; } 50% { opacity: 1; } }
+      .cloud1 { animation: drift 14s ease-in-out infinite; }
+      .cloud2 { animation: drift 18s ease-in-out infinite reverse; }
+      .gem { animation: floatY 3s ease-in-out infinite; }
+      .star1 { animation: twinkle 2.4s ease-in-out infinite; }
+      .star2 { animation: twinkle 3.2s ease-in-out infinite 0.8s; }
+      .torch { animation: pulse 1.2s ease-in-out infinite; }
+    </style>
+  </defs>
+
+  <!-- Sky -->
+  <rect width="860" height="230" rx="10" fill="url(#sky)"/>
+
+  <!-- Pixel Stars -->
+  <g class="px">
+    <rect x="48" y="24" width="4" height="4" fill="#fef08a" class="star1"/>
+    <rect x="132" y="42" width="4" height="4" fill="#e2e8f0" class="star2"/>
+    <rect x="240" y="18" width="4" height="4" fill="#fef08a" class="star2"/>
+    <rect x="380" y="28" width="4" height="4" fill="#e2e8f0" class="star1"/>
+    <rect x="520" y="16" width="4" height="4" fill="#fef08a" class="star1"/>
+    <rect x="650" y="34" width="4" height="4" fill="#e2e8f0" class="star2"/>
+    <rect x="770" y="22" width="4" height="4" fill="#fef08a" class="star1"/>
+    <rect x="815" y="54" width="4" height="4" fill="#e2e8f0" class="star2"/>
+  </g>
+
+  <!-- Pixel Moon -->
+  <g class="px" transform="translate(760, 26)">
+    <rect x="0" y="0" width="36" height="36" fill="#fef9c3"/>
+    <rect x="4" y="4" width="28" height="28" fill="#fef08a"/>
+    <rect x="8" y="10" width="6" height="6" fill="#fde047"/>
+    <rect x="20" y="18" width="8" height="8" fill="#fde047"/>
+  </g>
+
+  <!-- Pixel Clouds -->
+  <g class="px cloud1" opacity="0.22">
+    <rect x="70" y="32" width="76" height="14" fill="#e2e8f0"/>
+    <rect x="86" y="22" width="44" height="10" fill="#e2e8f0"/>
+  </g>
+  <g class="px cloud2" opacity="0.18">
+    <rect x="530" y="42" width="92" height="14" fill="#e2e8f0"/>
+    <rect x="550" y="32" width="52" height="10" fill="#e2e8f0"/>
+  </g>
+
+  <!-- Pixel Oak Tree (Left) -->
+  <g class="px" transform="translate(36, 102)">
+    <rect x="18" y="48" width="14" height="40" fill="#78350f"/>
+    <rect x="22" y="48" width="6" height="40" fill="#92400e"/>
+    <rect x="0" y="14" width="50" height="36" fill="#15803d"/>
+    <rect x="8" y="0" width="34" height="20" fill="#16a34a"/>
+    <rect x="4" y="20" width="12" height="12" fill="#22c55e"/>
+    <rect x="30" y="10" width="10" height="10" fill="#22c55e"/>
+  </g>
+
+  <!-- Floating Pixel Diamond & Emerald (Right) -->
+  <g class="px gem" transform="translate(746, 106)">
+    <!-- Diamond -->
+    <rect x="12" y="0" width="16" height="4" fill="#67e8f9"/>
+    <rect x="6" y="4" width="28" height="6" fill="#22d3ee"/>
+    <rect x="2" y="10" width="36" height="10" fill="#06b6d4"/>
+    <rect x="8" y="20" width="24" height="6" fill="#0891b2"/>
+    <rect x="14" y="26" width="12" height="6" fill="#0e7490"/>
+    <rect x="10" y="8" width="8" height="6" fill="#cffafe"/>
+  </g>
+
+  <!-- Redstone Torch -->
+  <g class="px" transform="translate(706, 146)">
+    <rect x="6" y="16" width="8" height="28" fill="#78350f"/>
+    <rect x="4" y="8" width="12" height="10" fill="#ef4444" class="torch"/>
+    <rect x="6" y="10" width="8" height="6" fill="#fca5a5" class="torch"/>
+  </g>
+
+  <!-- Center Title Card (Minecraft Obsidian Panel) -->
+  <g class="px">
+    <rect x="130" y="34" width="600" height="132" fill="#0f172a" fill-opacity="0.82" stroke="#334155" stroke-width="3"/>
+    <rect x="134" y="38" width="592" height="124" fill="none" stroke="#475569" stroke-width="1"/>
+  </g>
+
+  <!-- Title + Shadow -->
+  <text x="432" y="74" text-anchor="middle" font-size="30" class="title-shadow">HARSHDEEP SINGH</text>
+  <text x="430" y="72" text-anchor="middle" font-size="30" class="title">HARSHDEEP SINGH</text>
+
+  <!-- Subtitle -->
+  <text x="430" y="96" text-anchor="middle" font-size="12.5" class="sub">LVL 99 FULL STACK ENGINEER  •  CLIENT &amp; SERVER ARCHITECT</text>
+
+  <!-- Pixel Hearts (10 full hearts) -->
+  <g class="px" transform="translate(212, 110)">
+    <text x="-52" y="10" class="hud-lbl">HEALTH</text>
+    <!-- 10 pixel hearts spaced by 16px -->
+    <g fill="#ef4444">
+      <rect x="0" y="2" width="4" height="4"/><rect x="8" y="2" width="4" height="4"/><rect x="0" y="6" width="12" height="4"/><rect x="4" y="10" width="4" height="4"/>
+      <rect x="16" y="2" width="4" height="4"/><rect x="24" y="2" width="4" height="4"/><rect x="16" y="6" width="12" height="4"/><rect x="20" y="10" width="4" height="4"/>
+      <rect x="32" y="2" width="4" height="4"/><rect x="40" y="2" width="4" height="4"/><rect x="32" y="6" width="12" height="4"/><rect x="36" y="10" width="4" height="4"/>
+      <rect x="48" y="2" width="4" height="4"/><rect x="56" y="2" width="4" height="4"/><rect x="48" y="6" width="12" height="4"/><rect x="52" y="10" width="4" height="4"/>
+      <rect x="64" y="2" width="4" height="4"/><rect x="72" y="2" width="4" height="4"/><rect x="64" y="6" width="12" height="4"/><rect x="68" y="10" width="4" height="4"/>
+      <rect x="80" y="2" width="4" height="4"/><rect x="88" y="2" width="4" height="4"/><rect x="80" y="6" width="12" height="4"/><rect x="84" y="10" width="4" height="4"/>
+      <rect x="96" y="2" width="4" height="4"/><rect x="104" y="2" width="4" height="4"/><rect x="96" y="6" width="12" height="4"/><rect x="100" y="10" width="4" height="4"/>
+      <rect x="112" y="2" width="4" height="4"/><rect x="120" y="2" width="4" height="4"/><rect x="112" y="6" width="12" height="4"/><rect x="116" y="10" width="4" height="4"/>
+      <rect x="128" y="2" width="4" height="4"/><rect x="136" y="2" width="4" height="4"/><rect x="128" y="6" width="12" height="4"/><rect x="132" y="10" width="4" height="4"/>
+      <rect x="144" y="2" width="4" height="4"/><rect x="152" y="2" width="4" height="4"/><rect x="144" y="6" width="12" height="4"/><rect x="148" y="10" width="4" height="4"/>
+    </g>
+    <!-- Armor / Shields on right -->
+    <text x="190" y="10" class="hud-lbl">SCALE: 400M+ RECORDS</text>
+  </g>
+
+  <!-- Minecraft XP Bar -->
+  <g class="px" transform="translate(160, 134)">
+    <rect x="0" y="0" width="540" height="12" fill="#020617" stroke="#475569" stroke-width="2"/>
+    <rect x="2" y="2" width="490" height="8" fill="url(#xpGrad)"/>
+    <!-- Segment ticks -->
+    <rect x="60" y="2" width="2" height="8" fill="#020617" opacity="0.4"/>
+    <rect x="120" y="2" width="2" height="8" fill="#020617" opacity="0.4"/>
+    <rect x="180" y="2" width="2" height="8" fill="#020617" opacity="0.4"/>
+    <rect x="240" y="2" width="2" height="8" fill="#020617" opacity="0.4"/>
+    <rect x="300" y="2" width="2" height="8" fill="#020617" opacity="0.4"/>
+    <rect x="360" y="2" width="2" height="8" fill="#020617" opacity="0.4"/>
+    <rect x="420" y="2" width="2" height="8" fill="#020617" opacity="0.4"/>
+    <rect x="480" y="2" width="2" height="8" fill="#020617" opacity="0.4"/>
+    <text x="270" y="24" text-anchor="middle" class="xp-txt">BIOME: NEXT.JS  •  REACT  •  TYPESCRIPT  •  NODE/BUN  •  POSTGRES/PARADEDB  •  AI AGENTS</text>
+  </g>
+
+  <!-- Minecraft Grass & Dirt Ground Blocks -->
+  <g class="px" transform="translate(0, 190)">
+    <rect x="0" y="0" width="860" height="10" fill="#22c55e"/>
+    <rect x="0" y="6" width="860" height="6" fill="#16a34a"/>
+    <rect x="0" y="12" width="860" height="28" fill="#78350f"/>
+    <!-- Dirt speckles -->
+    <rect x="24" y="18" width="8" height="6" fill="#92400e"/>
+    <rect x="96" y="24" width="12" height="6" fill="#451a03"/>
+    <rect x="180" y="16" width="10" height="6" fill="#92400e"/>
+    <rect x="280" y="22" width="8" height="6" fill="#451a03"/>
+    <rect x="390" y="18" width="12" height="6" fill="#92400e"/>
+    <rect x="510" y="24" width="10" height="6" fill="#451a03"/>
+    <rect x="640" y="16" width="12" height="6" fill="#92400e"/>
+    <rect x="760" y="22" width="10" height="6" fill="#451a03"/>
+    <rect x="820" y="18" width="8" height="6" fill="#92400e"/>
+  </g>
+</svg>
